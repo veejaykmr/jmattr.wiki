@@ -88,7 +88,7 @@ The core library's design is shown below. The static class structure and key rel
 ### Structure and Relationships
 ![JMattr class diagram][class_diagram_jmattr]
 
-[class_diagram_jmattr]: http://github.com/veejaykmr/jmattr/wiki/images/class_diagram_jmattr.jpg "JMattr Class Diagram"
+[class_diagram_jmattr]: https://github.com/veejaykmr/jmattr/wiki/images/class_diagram_jmattr.jpg "JMattr Class Diagram"
 
 
 Under the hood JMattr uses a build time java annotation processor to generate service entry files under **META-INF/jmattr/services** and then during the runtime scans the classpath for all jmattr services and then registers these classes along with the meta attributes attached with the classes. The key entities and their responsibilities are briefly described below,
@@ -103,12 +103,12 @@ Under the hood JMattr uses a build time java annotation processor to generate se
 ### Build time annotation processing
 ![JMattr Build Time annotation processing sequence diagram][sequence_diagram_bt_jmattr]
 
-[sequence_diagram_bt_jmattr]: http://github.com/veejaykmr/jmattr/wiki/images/sequence_diagram_bt_jmattr.jpg "JMattr BT processing"
+[sequence_diagram_bt_jmattr]: https://github.com/veejaykmr/jmattr/wiki/images/sequence_diagram_bt_jmattr.jpg "JMattr BT processing"
 
 ### Run time annotation processing
 ![JMattr Run Time annotation processing sequence diagram][sequence_diagram_rt_jmattr]
 
-[sequence_diagram_rt_jmattr]: http://github.com/veejaykmr/jmattr/wiki/images/sequence_diagram_rt_jmattr.jpg "JMattr RT processing"
+[sequence_diagram_rt_jmattr]: https://github.com/veejaykmr/jmattr/wiki/images/sequence_diagram_rt_jmattr.jpg "JMattr RT processing"
 
 ## More features of JMattr
 -------
